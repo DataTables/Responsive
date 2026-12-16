@@ -1,0 +1,18 @@
+@use 'defaults.scss';
+@use 'shared.scss';
+
+div.dtr-bs-modal table.table tr:first-child td {
+	border-top: none;
+}
+
+table.dataTable.table-bordered {
+	// First column is hidden and that is what gives the table is border
+	th.dtr-control.dtr-hidden + *,
+	td.dtr-control.dtr-hidden + * {
+		border-left-width: 1px;
+	}
+}
+
+html[data-theme="dark"] {
+	--dtr-control-triangle_color: rgba(255, 255, 255, 0.5);
+}
